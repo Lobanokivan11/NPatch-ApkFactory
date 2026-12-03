@@ -10,6 +10,15 @@
       }
     },
     {
+      "nickname": "RETROPLE",
+      "type": "direct",
+      "data": {
+        "source": "apkpure",
+        "value": "com.retrople.retro",
+        "version": "latest"
+      }
+    },
+    {
       "nickname": "STEAM",
       "type": "direct",
       "data": {
