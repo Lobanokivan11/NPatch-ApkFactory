@@ -10,7 +10,7 @@
       }
     },
     {
-      "nickname": "RETROPLE",
+      "nickname": "RETROPLE-GAME",
       "type": "direct",
       "data": {
         "source": "apkpure",
@@ -19,7 +19,7 @@
       }
     },
     {
-      "nickname": "STEAM",
+      "nickname": "STEAM-ANDROID",
       "type": "direct",
       "data": {
         "source": "apkpure",
